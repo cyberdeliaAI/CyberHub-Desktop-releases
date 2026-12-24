@@ -4,17 +4,17 @@ Find the prompt behind an image, compare two generations, and save the settings 
 
 [Download the latest release](https://github.com/cyberdeliaAI/CyberHub-Desktop-releases/releases/latest) · [See the tools in action](https://www.cyberdesktop.app/#tools) · [Release history](https://github.com/cyberdeliaAI/CyberHub-Desktop-releases/releases)
 
-## Download CyberHub Desktop 0.2.0
+## Download CyberHub Desktop 0.3.0
 
 | Platform | Download | Requirements |
 | --- | --- | --- |
-| Windows | [Windows x64 ZIP](https://github.com/cyberdeliaAI/CyberHub-Desktop-releases/releases/download/v0.2.0/CyberHub-Desktop-0.2.0-Windows-x64.zip) | Windows 10 or 11 with Microsoft Edge WebView2 Runtime |
-| macOS | [Universal Mac ZIP](https://github.com/cyberdeliaAI/CyberHub-Desktop-releases/releases/download/v0.2.0/CyberHub-Desktop-0.2.0-macOS-universal.zip) | Apple Silicon or Intel |
-| Linux | [Linux x86-64 tar.gz](https://github.com/cyberdeliaAI/CyberHub-Desktop-releases/releases/download/v0.2.0/CyberHub-Desktop-0.2.0-Linux-x64.tar.gz) | Ubuntu 22.04 build with GTK 3 and WebKitGTK 4.1 |
+| Windows | [Windows x64 ZIP](https://github.com/cyberdeliaAI/CyberHub-Desktop-releases/releases/download/v0.3.0/CyberHub-Desktop-0.3.0-Windows-x64.zip) | Windows 10 or 11 with Microsoft Edge WebView2 Runtime |
+| macOS | [Universal Mac ZIP](https://github.com/cyberdeliaAI/CyberHub-Desktop-releases/releases/download/v0.3.0/CyberHub-Desktop-0.3.0-macOS-universal.zip) | Apple Silicon or Intel |
+| Linux | [Linux x86-64 tar.gz](https://github.com/cyberdeliaAI/CyberHub-Desktop-releases/releases/download/v0.3.0/CyberHub-Desktop-0.3.0-Linux-x64.tar.gz) | Ubuntu 22.04 build with GTK 3 and WebKitGTK 4.1 |
 
 Choose the archive for your computer. GitHub's automatic “Source code” archives contain the files from this download page. The application is in the platform archives above.
 
-[Release notes](https://github.com/cyberdeliaAI/CyberHub-Desktop-releases/releases/tag/v0.2.0) · [SHA-256 checksums](https://github.com/cyberdeliaAI/CyberHub-Desktop-releases/releases/download/v0.2.0/SHA256SUMS.txt)
+[Release notes](https://github.com/cyberdeliaAI/CyberHub-Desktop-releases/releases/tag/v0.3.0) · [SHA-256 checksums](https://github.com/cyberdeliaAI/CyberHub-Desktop-releases/releases/download/v0.3.0/SHA256SUMS.txt)
 
 ## Install and try the demo
 
@@ -36,9 +36,9 @@ open -n "/Applications/CyberHub Desktop.app" --args --demo
 
 ### Linux
 
-Extract the archive, open a terminal in the extracted folder and run `./cyberhub-local-gallery`. Add `--demo` for the sample catalog. The Ubuntu runtime libraries include `libwebkit2gtk-4.1-0`, `libgtk-3-0`, `libxdo3`, `libkeyutils1` and `librsvg2-2`.
+Extract the archive, open a terminal in the extracted folder and run `./cyberhub-local-gallery`. Add `--demo` for the sample catalog. The Ubuntu runtime libraries include `libwebkit2gtk-4.1-0`, `libgtk-3-0`, `libxdo3`, `libdbus-1-3`, `libkeyutils1` and `librsvg2-2`.
 
-On Linux, use JSON for Prompt Library imports. You may need to enter saved API keys again after rebooting. Install new releases manually.
+On Linux, use JSON for Prompt Library imports. API keys are kept by GNOME Keyring or KWallet; without one of these, you may need to enter them again after rebooting. Install new releases manually.
 
 ## Your first five minutes
 
@@ -72,24 +72,24 @@ Desktop checks GitHub for stable releases once a day by default. Change this in 
 <details>
 <summary>Verify a download</summary>
 
-Compare the full hash with the line for your archive in [SHA256SUMS.txt](https://github.com/cyberdeliaAI/CyberHub-Desktop-releases/releases/download/v0.2.0/SHA256SUMS.txt). Run the command from the folder containing your download.
+Compare the full hash with the line for your archive in [SHA256SUMS.txt](https://github.com/cyberdeliaAI/CyberHub-Desktop-releases/releases/download/v0.3.0/SHA256SUMS.txt). Run the command from the folder containing your download.
 
 **Windows PowerShell**
 
 ```powershell
-Get-FileHash .\CyberHub-Desktop-0.2.0-Windows-x64.zip -Algorithm SHA256
+Get-FileHash .\CyberHub-Desktop-0.3.0-Windows-x64.zip -Algorithm SHA256
 ```
 
 **macOS**
 
 ```sh
-shasum -a 256 CyberHub-Desktop-0.2.0-macOS-universal.zip
+shasum -a 256 CyberHub-Desktop-0.3.0-macOS-universal.zip
 ```
 
 **Linux**
 
 ```sh
-sha256sum CyberHub-Desktop-0.2.0-Linux-x64.tar.gz
+sha256sum CyberHub-Desktop-0.3.0-Linux-x64.tar.gz
 ```
 
 If the hashes differ, discard the archive and download it again from the official release page.
