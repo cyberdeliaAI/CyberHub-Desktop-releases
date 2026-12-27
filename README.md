@@ -98,7 +98,7 @@ If the hashes differ, discard the archive and download it again from the officia
 
 ## Help
 
-Ask your question on [Discord](https://discord.gg/88R2hdjb22). For something private, email info@cyberdelia.nl.
+Ask your question on [GitHub](https://github.com/cyberdeliaAI/CyberHub-Desktop-releases/issues). Everyone can read it. For something private, email info@cyberdelia.nl.
 
 ## License
 
