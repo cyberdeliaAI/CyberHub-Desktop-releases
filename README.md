@@ -18,7 +18,7 @@ Choose the archive for your computer. GitHub's automatic “Source code” archi
 
 ## Install and try the demo
 
-Quit any running copy before updating. Try the demo to explore twelve generated images in a temporary catalog. Quit the demo and open Desktop normally when you are ready to add your folders.
+Quit any running copy before updating. Try the demo to explore twelve simple colour test images in a temporary catalog. Quit the demo and open Desktop normally when you are ready to add your folders.
 
 ### Windows
 
@@ -96,6 +96,10 @@ If the hashes differ, discard the archive and download it again from the officia
 
 </details>
 
+## Help
+
+Ask your question on [Discord](https://discord.gg/88R2hdjb22). For something private, email info@cyberdelia.nl.
+
 ## License
 
-CyberHub Desktop is proprietary software. Each application archive includes the end user license agreement and third-party notices. Please share the [official download page](https://github.com/cyberdeliaAI/CyberHub-Desktop-releases/releases/latest) with others.
+CyberHub Desktop is free for personal and business use. It is closed-source software. The images you make are yours. Read the [license](LICENSE.md). It replaces the license agreement in the archives of 0.3.0 and earlier. Each archive also includes the third-party notices. Please share the [official download page](https://github.com/cyberdeliaAI/CyberHub-Desktop-releases/releases/latest) with others.
